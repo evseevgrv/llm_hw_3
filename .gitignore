@@ -1,0 +1,6 @@
+__pycache__/
+data
+runs/
+adapter/
+*.tmp
+hw3_adapter.zip
